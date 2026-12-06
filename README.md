@@ -13,6 +13,7 @@ Computer Engineering Student | Cybersecurity & Software Engineering
 - 📚 GPA: 3.42 / 4.00
 - 💼 Software development internship experience at Etiya
 - 🛡️ Cybersecurity training at Siber Vatan
+- 💻 Actively developing practical cybersecurity skills through Hack The Box Academy
 - 🌱 Currently developing my skills in Application Security and Secure Coding
 - 🌍 Open to international internship opportunities
 
